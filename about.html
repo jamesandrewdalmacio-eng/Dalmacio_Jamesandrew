@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="media.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pompiere&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+    <div class="container grid-container">
+        <div class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html"class="active">About</a></li>
+                <li><a href="contact.html">Contact<br>Us</a></li>
+             </ul>
+            <div id="logo">“MY PORTFOLIO”</div>
+        <span id="menu">&#9776;</span>
+        </div>
+        <div class="text-section">
+            <h1>ABOUT me</h1>
+            <hr />
+            <p>Im an aspiring IT professional with a passion for technology and problem solving.I'd love to build a project that would make life easier.I’m always eager to explore new tools and expand my technical knowledge.<br><br>these are the languages that i know ,<strong>c++,Java,SQL,HTML and CSS</strong></p>
+            <hr />
+        </div>
+
+        <div class="image-section">
+            <img src="andoy.jpg" alt="James Andrew Dalmacio" />
+        </div>
+    </div>
+    <script>
+        const toggle = document.querySelector('#menu');
+        const navlinks = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            navlinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
